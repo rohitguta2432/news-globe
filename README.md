@@ -79,3 +79,11 @@ Features from the original concept that genuinely need a backend, and how they'd
 [MIT](LICENSE) © Rohit Raj
 
 Built with [globe.gl](https://github.com/vasturiano/globe.gl). Data © USGS, NASA EONET, and CoinGecko — all public, all free.
+
+---
+
+### 🤝 Work with me
+
+I'm an **AI Consultant · Forward Deployed Engineer** — I embed with teams and ship AI to production: agents, MCP integrations, and LLM features, with evals proving they work.
+
+**→ [rohitraj.tech/en/hire](https://rohitraj.tech/en/hire)**
